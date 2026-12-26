@@ -155,7 +155,7 @@ footer strong{color:var(--ink)}
       <div class="card"><img class="phone" data-img="ins" alt="Cycle regularity and mood charts"><h3>Everyday charts</h3><p>Cycle regularity, mood, weight, sleep and BBT trends from your own logs.</p></div>
       <div class="card"><img class="phone" data-img="preg" alt="Pregnancy mode Home showing week 25"><h3>Modes for each stage</h3><p>Cycle tracking, pregnancy, postpartum, perimenopause, or tracking without a period.</p></div>
       <div class="card"><img class="phone" data-img="article" alt="A Learn article about self-care during your cycle"><h3>Learn</h3><p>Short articles with sources listed, for education and not medical advice.</p></div>
-      <div class="card"><img class="phone" data-img="dark" alt="Home screen in the Night Garden dark theme"><h3>Light and dark</h3><p>Two themes, Paper &amp; Berry and Night Garden, each in light or dark.</p></div>
+      <div class="card"><img class="phone" data-img="dark" alt="Home screen in the Night Garden dark theme"><h3>Light and dark</h3><p>Two themes: Paper &amp; Berry (light) and Night Garden (dark).</p></div>
       <div class="card"><img class="phone" data-img="p_sec" alt="Privacy settings screen"><h3>All privacy controls</h3><p>App lock, encrypted backup, export and delete-all. More below.</p></div>
     </div>
   </section>
@@ -186,8 +186,8 @@ footer strong{color:var(--ink)}
         <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>No ads, no ad profile</b><span>Aria shows no ads and builds no advertising profile from your health logs.</span></div>
         <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>App lock</b><span>A 4 or 6 digit PIN, with fingerprint or face unlock if your phone supports it.</span></div>
         <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Encrypted backup</b><span>Save a passphrase-protected backup file that only you can open.</span></div>
-        <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Export any time</b><span>Take all of your data with you as CSV or JSON. PDF reports are part of Aria+.</span></div>
-        <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Delete everything</b><span>One action erases everything you logged and replaces the encryption key, so old copies can't be opened. Only the random purchase ID stays until you uninstall Aria.</span></div>
+        <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Export any time</b><span>Take everything you logged with you as CSV or JSON. PDF reports are part of Aria+.</span></div>
+        <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Delete everything</b><span>One action erases everything you logged and replaces the encryption key, so old copies can't be opened. Only the random purchase ID stays. If you bought Aria+, a copy of it can stay in your Google backup after you remove Aria.</span></div>
         <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Crash reports off by default</b><span>Off unless you turn them on. Aria keeps your entries out of the reports. Reports written by the phone's system hold technical details only.</span></div>
         <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Lock screen stays discreet</b><span>The home-screen widget shows only the cycle day, and you can switch that off.</span></div>
         <div class="pi"><b><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Purchases stay separate</b><span>Google Play handles payment. Checking your Aria+ status never includes your health logs.</span></div>
@@ -239,7 +239,7 @@ document.querySelectorAll('img[data-img]').forEach(i => { i.src = IMG[i.dataset.
 
 /* hero switch */
 const hero = {
-  free: { img: 'locked', alt: 'Insights in the free version, with advanced charts locked', note: 'Free: everyday charts from your logs. The advanced charts show a short preview of what they do.' },
+  free: { img: 'locked', alt: 'Insights in the free version, with advanced charts locked', note: 'Free: everyday charts from your logs. The advanced charts are named, with a note on what they need.' },
   plus: { img: 'c_tog', alt: 'The What goes together chart in Aria+', note: 'Aria+: the advanced charts open, like this one showing which logged things tend to rise and fall on the same days.' }
 };
 const heroImg = document.getElementById('heroImg'), heroNote = document.getElementById('heroNote');
@@ -258,7 +258,7 @@ const charts = [
   { k: 'c_phase', n: 'Symptoms from phase to phase', d: 'Which kinds of symptoms you logged in one estimated phase of your cycle and again in the next, across your completed cycles.' },
   { k: 'c_cmp', n: 'Cycle comparison', d: 'Your recent cycles lined up from day one, so you can see how flow and length compared.' },
   { k: 'c_flow', n: 'Flow intensity', d: 'How heavy the flow you logged was, cycle after cycle.' },
-  { k: 'c_year', n: 'Year at a glance', d: 'Every day of the past year in one grid, shaded by how much you logged. It is not a health score.' }
+  { k: 'c_year', n: 'Year at a glance', d: 'Every day of the past year in one grid, shaded by the mood, sleep quality and symptom strength you logged. It is not a health score.' }
 ];
 const feats = [
   { id: 'charts', label: 'Advanced charts', render() {
